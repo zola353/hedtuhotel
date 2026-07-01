@@ -1,0 +1,6 @@
+{
+  "name": "ዘመናዊ የሆቴል መቆጣጠሪያ",
+  "description": "የሆቴል ትዕዛዞች፣ የባር ክምችት፣ የሰራተኞች እዳ ቁጥጥር እና የካራንቡላ ጨዋታዎች መከታተያ ሲስተም",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
